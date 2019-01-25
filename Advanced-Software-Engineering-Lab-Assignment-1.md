@@ -1,7 +1,7 @@
 # Advanced Software Engineering
 ## Goutham Gandreddi
-### Student Id - 16286424
-### E-mail - ggckb@mail.umkc.edu 
+## Student Id - 16286424
+## E-mail - ggckb@mail.umkc.edu 
 
 
 ### Created github profile and sample project 'demo' and the screenshot of my profile is below.
