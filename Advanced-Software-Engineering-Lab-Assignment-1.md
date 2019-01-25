@@ -28,6 +28,6 @@
 ![](https://github.com/gouthamgandreddi/demo/blob/master/screenshots/Brackets%20IDE.png)
 
 
-### Taken the screenshots of Ionic ,Node & NPM installation is done and the screenshot with their versions is as below 
+### Installation of Node, NPM & Ionic installation is done and the screenshot with their versions is as below 
 ![](https://github.com/gouthamgandreddi/demo/blob/master/screenshots/Node%2CNPM%2CIonic%20Installation%20versions%20.png)
 
