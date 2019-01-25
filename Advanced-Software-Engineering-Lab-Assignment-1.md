@@ -1,5 +1,5 @@
-# Advanced Software Engineering
-## Goutham Gandreddi
+# Advanced Software Engineering -  LAB 1
+## Goutham Gandreddi & Premchand .L
 ## Student Id - 16286424
 ## E-mail - ggckb@mail.umkc.edu 
 
