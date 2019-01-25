@@ -5,7 +5,7 @@
 
 
 ### Created github profile and sample project 'demo' and the screenshot of my profile is below.
-![]()
+![](https://github.com/gouthamgandreddi/demo/blob/master/screenshots/Github%20Profile.png)
 
 ### Zenhub Profile is created and below is the screenshot
 ![]()
