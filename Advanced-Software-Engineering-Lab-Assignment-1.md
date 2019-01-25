@@ -16,9 +16,6 @@
 ###Goutham Gandreddi-
 ![](https://github.com/gouthamgandreddi/demo/blob/master/screenshots/ZenHub.png)
 
-###Premchand .L -
-![](![](https://github.com/pl6c2/Assignment1/blob/master/Assignment1/Screenshot%20(1).png))
-
 ### Creatley account is created and the screenshot is below
 ###Goutham Gandreddi-
 ![](https://github.com/gouthamgandreddi/demo/blob/master/screenshots/Creately.png)
